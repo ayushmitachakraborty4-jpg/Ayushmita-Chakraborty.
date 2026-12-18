@@ -11,7 +11,7 @@ Motivated first-year BBA (General) student at Bhawanipur Global Campus with an 8
 * **Coursework:** Basics of Financial Accounting, Basics of Mathematics, Principles & Practice of Management, Macro Economics & Business Environment, Business Communication & Soft Skills, Data Visualisation – IBM (Internal VAC)
 
 **Carmel High School** | Kolkata, West Bengal  
-*Higher Secondary (Class XII) – WBCHSE* | 2026 | 88.8%
+*Higher Secondary (Class XII) – WBCHSE* | 2026 | 88.8% |
 *Secondary (Class X) – WBCHSE* | Completed 2024
 
 ## Skills
